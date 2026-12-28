@@ -47,7 +47,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} missed!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} released\nthe captured monster!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -257,7 +257,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +}'s attack\nincreased by <1\u0004\u0001>{3, value}!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}'s Attack\nincreased by <1\u0004\u0001>{3, value}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -271,7 +271,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +}'s attack\nincreased by <1\u0004\u0001>{3, value}!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}'s Defense\nincreased by <1\u0004\u0001>{3, value}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -285,7 +285,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +}'s defense\nincreased by <1\u0004\u0001>{3, value}!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}'s speed\nincreased by <1\u0004\u0001>{3, value}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

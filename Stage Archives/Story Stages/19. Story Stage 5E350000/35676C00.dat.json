@@ -327,7 +327,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Further ahead, floor will\nsuddenly disappear, and will<1\"\u0000>\nfall all way down to flow\nbelow... Where need walk,<1\"\u0000>\nif not want fall down?",
+			"text_contents": "Further ahead, floor will\nsuddenly disappear, and will<1\"\u0000>\nfall all way down to floor\nbelow... Where need walk,<1\"\u0000>\nif not want fall down?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -495,7 +495,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I've been waiting for this all\nthe time! Now, had over the<1\"\u0000>\nOrbs you're holding!!",
+			"text_contents": "I've been waiting for this all\nthe time! Now, hand over the<1\"\u0000>\nOrbs you're holding!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -509,7 +509,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Forget it, I can't let you have\nthem! If you gather all the<1\"\u0000>\nthe Orbs, the world\nwill be in big trouble!!",
+			"text_contents": "Forget it, I can't let you have\nthem! If you gather all<1\"\u0000>\nthe Orbs, the world\nwill be in big trouble!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1083,7 +1083,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, Crystal!? What in the world\nare you doing here!?",
+			"text_contents": "Oh, <17\u0003>{6, DenpaCustom}<2s耀>{3, name, +}!? What in the world\nare you doing here!?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1139,7 +1139,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "B-But if Crystal says so, then\nI think it is for now.<1\"\u0000>\nAs for the Orbs, I won't be\nin your way anymore.<1\"\u0000>\nAt the very least, make\nsure to take good care<1\"\u0000>\nof that nasty <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
+			"text_contents": "B-But if <17\u0003>{6, DenpaCustom}<2s耀>{3, name, +} says so, then\nI think it is better<1\"\u0000>\nto leave you alone for now...\nAs for the Orbs, I won't be<1\"\u0000>\nin your way anymore.\nAt the very least, make<1\"\u0000>\nsure to take good care\nof that nasty <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

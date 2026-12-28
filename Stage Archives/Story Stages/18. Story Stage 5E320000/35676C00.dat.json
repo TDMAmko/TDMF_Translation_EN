@@ -257,7 +257,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Welcome to <17\u0003>{8, MessageMapName, +}<2耀>{4, message}.\nThis is the realm ruled by<1\"\u0000>\nthe Incarnation of Water,\n\"<17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}\"!<1\"\u0000>\nIf you want to get your\nhands on the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +},<1\"\u0000>\nyou mustn't act rudely!",
+			"text_contents": "Welcome to <17\u0003>{8, MessageMapName, +}<2耀>{4, message}.\nThis is the realm ruled by<1\"\u0000>\nthe Incarnation of Water,\n\"<17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}\".<1\"\u0000>\nIf you want to get your\nhands on the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +},<1\"\u0000>\nyou mustn't act rudely!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -285,7 +285,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Most of the monsters guarding\nthis temple are minions of<1\"\u0000>\n<17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}. Most of them\nare monsters with<1\"\u0000>\nthe \"Marine\" type!",
+			"text_contents": "Most of the monsters guarding\nthis temple are minions of<1\"\u0000>\n<17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}. Usually,\nthese monsters belong<1\"\u0000>\nto the \"Marine\" type!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -313,7 +313,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "When you are affected by the\neffect \"Fear\" from monsters of<1\"\u0000>\nthe dark, you become immobilized.\nBut I heard that if you have<1\"\u0000>\n\"Fear Res\" you'll be fine.\nI think I've even heard there's<1\"\u0000>\nequipment with this effect.",
+			"text_contents": "When you are affected by the\neffect \"Fear\" from monsters of<1\"\u0000>\nthe dark, you become immobilized.\nBut I heard that if you have<1\"\u0000>\n\"Fear Res\", you'll be fine.\nI think I've even heard there's<1\"\u0000>\nequipment with this effect.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -565,7 +565,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Welcome! I am the Incarnation\nof Water, <17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}!!<1\"\u0000>\nYou desire the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +},\naren't you? Then let's settle<1\"\u0000>\nthis with a battle!\nI have to see it myself<1\"\u0000>\nwhether you are worthy of\nholding the Orb!",
+			"text_contents": "Welcome! I am the Incarnation\nof Water, <17\u0003>{9, MonsterParameter, +}<2ď耀>{3, name, +}!!<1\"\u0000>\nYou desire the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +},\ndon't you? Then, let's settle<1\"\u0000>\nthis with a battle!\nI have to see it myself<1\"\u0000>\nwhether you are worthy of\nholding the Orb!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1097,7 +1097,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Heh, heh, heh...\nIt's been a while, hasn't it?",
+			"text_contents": "Heh, heh, heh...\nIt's been a while, huh?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1755,7 +1755,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "It's scary., but...to settle\nthis insanity for once<1\"\u0000>\nand for all, we have no\nchoice but to go!",
+			"text_contents": "It's scary, but...to settle\nthis insanity for once<1\"\u0000>\nand for all, we have no\nchoice but to go!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

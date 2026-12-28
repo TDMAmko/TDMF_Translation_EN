@@ -593,105 +593,105 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"<18\u0000>最大<19\u0000>さいだい<1:\u0000>ＨＰ\"が<18\u0000>増<19\u0000>ふ<1:\u0000>える。",
+			"text_contents": "Eat this to increase\nyour maximum HP.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"<18\u0000>最大<19\u0000>さいだい<1:\u0000>ＡＰ\"が<18\u0000>増<19\u0000>ふ<1:\u0000>える。",
+			"text_contents": "Eat this to increase\nyour maximum AP.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"こうげきりょく\"が<18\u0000>上<19\u0000>あ<1:\u0000>がる。",
+			"text_contents": "Eat this to raise your Attack.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"ぼうぎょりょく\"が<18\u0000>上<19\u0000>あ<1:\u0000>がる。",
+			"text_contents": "Eat this to raise your Defense.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"すばやさ\"が<18\u0000>上<19\u0000>あ<1:\u0000>がる。",
+			"text_contents": "Eat this to raise your Speed.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>食<19\u0000>た<1:\u0000>べると\"つりの<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>\"が<18\u0000>増<19\u0000>ふ<1:\u0000>える。",
+			"text_contents": "Eat this to increase\nyour Fishing Exp.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>釣<19\u0000>つ<1:\u0000>りが<18\u0000>上<19\u0000>う<1:\u0000><18\u0000>手<19\u0000>ま<1:\u0000>くなるレベルアップアイテム。\n<18\u0000>使用<19\u0000>しよう<1:\u0000>するとつり<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が100<18\u0000>得<19\u0000>え<1:\u0000>られる。",
+			"text_contents": "Eat this to increase\nyour Fishing Exp by 100.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>釣<19\u0000>つ<1:\u0000>りが<18\u0000>上<19\u0000>う<1:\u0000><18\u0000>手<19\u0000>ま<1:\u0000>くなるレベルアップアイテム。\n<18\u0000>使用<19\u0000>しよう<1:\u0000>するとつり<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が250<18\u0000>得<19\u0000>え<1:\u0000>られる。",
+			"text_contents": "Eat this to increase\nyour Fishing Exp by 250.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>釣<19\u0000>つ<1:\u0000>りが<18\u0000>上<19\u0000>う<1:\u0000><18\u0000>手<19\u0000>ま<1:\u0000>くなるレベルアップアイテム。\n<18\u0000>使用<19\u0000>しよう<1:\u0000>するとつり<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が400<18\u0000>得<19\u0000>え<1:\u0000>られる。",
+			"text_contents": "Eat this to increase\nyour Fishing Exp by 400.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>飲<19\u0000>の<1:\u0000>むと<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が<18\u0000>少<19\u0000>すこ<1:\u0000>し<18\u0000>得<19\u0000>え<1:\u0000>られるドリンク。\nパーティメニューのアイテムから<18\u0000>使<19\u0000>つか<1:\u0000>おう。",
+			"text_contents": "Drink this to increase your Exp\nby a bit. Use in Party Menu.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>飲<19\u0000>の<1:\u0000>むと<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が<18\u0000>得<19\u0000>え<1:\u0000>られるドリンク。\nパーティメニューのアイテムから<18\u0000>使<19\u0000>つか<1:\u0000>おう。",
+			"text_contents": "Drink this to increase your Exp\nmoderately. Use in Party Menu.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>飲<19\u0000>の<1:\u0000>むとかなりの<18\u0000>経験値<19\u0000>けいけんち<1:\u0000>が<18\u0000>得<19\u0000>え<1:\u0000>られるドリンク。\nパーティメニューのアイテムから<18\u0000>使<19\u0000>つか<1:\u0000>おう。",
+			"text_contents": "Drink this to increase your Exp\ngreatly. Use in Party Menu.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "モンスターが<18\u0000>食<19\u0000>た<1:\u0000>べるとレベルアップするフルーツ。\n<18\u0000>仲間<19\u0000>なかま<1:\u0000>のモンスターにあげてみよう！",
+			"text_contents": "Raises level of a monster\ncompanion. Feed it to one!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>妖精<19\u0000>ようせい<1:\u0000>が<18\u0000>食<19\u0000>た<1:\u0000>べるとレベルアップするフルーツ。\n<18\u0000>仲間<19\u0000>なかま<1:\u0000>の<18\u0000>妖精<19\u0000>ようせい<1:\u0000>にあげてみよう！",
+			"text_contents": "Raises level of a fairy\ncompanion. Give it to one!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>地底人<19\u0000>ちていじん<1:\u0000>が<18\u0000>食<19\u0000>た<1:\u0000>べるとレベルアップするフルーツ。\n<18\u0000>仲間<19\u0000>なかま<1:\u0000>の<18\u0000>地底人<19\u0000>ちていじん<1:\u0000>にあげてみよう！",
+			"text_contents": "Raises level of a dwarf\ncompanion. Give it to one!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

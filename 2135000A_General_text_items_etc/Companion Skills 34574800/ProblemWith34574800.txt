@@ -1,0 +1,12 @@
+Current version of tdmfscripteditor does not 100% perfectly repack this file!
+Slight hex edits are necessary to avoid buggy companion alignments
+(the edits are only necessary at start of the repacked dat file):
+
+Offset      |   Faulty Hex Value   |   Correct Value
+00...1004   |	       50          |	 18
+00...1008   |	      +30	   |	-30 (substract the total number by 30 in hexadecimal base!)
+00...100C   |		04	   |	 34
+
+(not sure if all fixes must be applied but these changes resolved the issue!)
+
+extract-v2/repack-v2 seems to be the most promising one => Check out!

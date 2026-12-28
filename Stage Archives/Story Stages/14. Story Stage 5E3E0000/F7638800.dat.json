@@ -551,7 +551,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, I see...Don't worry!!\nYou know,I'm<1\"\u0000>\nnot an evil monster!!",
+			"text_contents": "Oh, I see...Don't worry!!\nYou know, I'm<1\"\u0000>\nnot an evil monster!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -677,7 +677,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hey, hey, hey, wait a bit!<1\"\u0000>\nDo you even know how to get your\nhands on <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}?",
+			"text_contents": "Hey, hey, hey, wait a bit!<1\"\u0000>\nDo you even know how to get\nyour hands on the <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -929,7 +929,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I-if you go up the stairs,\nyou'll encounter a monster with<1\"\u0000>\nthe name \"<17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +} guarding\nthe orb. T-there's a trial<1\"\u0000>\nwhere your strength will be\ntested by that monster.<1\"\u0000>\nI-if you fight and win,\nyou'll get the orb. By the way,<1\"\u0000>\nI'll also tell you about\nthe weakness of <17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +}<1\"\u0000>\nwhich I heard through the\ngrapevine. As <17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +} is\na wind monster, it seems that<1\"\u0000>\nit ice attacks are effective\nagainst them. Also, I heard that<1\"\u0000>\nthey can summon minions of<1\"\u0000>\ndifferent elements! Make sure\nto be prepared against<1\"\u0000>\naall kinds of elements.",
+			"text_contents": "I-if you go up the stairs,\nyou'll encounter a monster with<1\"\u0000>\nthe name \"<17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +} guarding\nthe orb. T-there's a trial<1\"\u0000>\nwhere your strength will be\ntested by that monster.<1\"\u0000>\nI-if you fight and win,\nyou'll get the orb. By the way,<1\"\u0000>\nI'll also tell you about\nthe weakness of <17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +}<1\"\u0000>\nwhich I heard through the\ngrapevine. As <17\u0003>{9, MonsterParameter, +}<2˶耀>{3, name, +} is\na wind monster, it seems that<1\"\u0000>\nice attacks are effective\nagainst them. Also, I heard<1\"\u0000>\nthat they can summon minions<1\"\u0000>\nof different elements! Make\nsure to be prepared against<1\"\u0000>\nall kinds of elements.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1867,7 +1867,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "This-this is t-the <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}...",
+			"text_contents": "This-this is\nt-the <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2399,7 +2399,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Ugh! Shut up!<1\"\u0000>\nAs always, you Denpa Men are\nnothing but infuriating jerks!!<1\"\u0000>\nBut since <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +} is already\nmine, I'll let you go.",
+			"text_contents": "Ugh! Shut up!<1\"\u0000>\nAs always, you Denpa Men are\nnothing but infuriating jerks!!<1\"\u0000>\nBut since the <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +} is\nalready mine,<1\"\u0000>\nI'll let you go.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2525,7 +2525,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hehehe...<1\"\u0000>\n<17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}'s hideout is\nthe place whre I'm supposed<1\"\u0000>\nto hand it over to her\nanyway. This will help my<1\"\u0000>\nown ambitions!",
+			"text_contents": "Hehehe...<1\"\u0000>\n<17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}'s hideout is\nthe place where I'm supposed<1\"\u0000>\nto hand it over to her\nanyway. This will help my<1\"\u0000>\nown ambitions!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

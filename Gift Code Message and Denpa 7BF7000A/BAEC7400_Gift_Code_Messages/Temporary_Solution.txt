@@ -1,0 +1,18 @@
+Temporary Solution for fixing repack issues with campaignCodeLocal_JP.bin:
+
+DISCLAIMER: The script was generated via Claude Code.
+If you are unsure about its functions, the code can be simply viewed via
+a text editor. This is only supposed to be a temporary solution as long as
+tdmfscripteditor is not able to correctly repack campaignCodeLocal_JP.bin.
+
+1) Ensure that campaignCodeLocal_JP_ORIGINAL.bin and campaignCodeLocal_JP.bin.json (with translated gift code messages) are in the same folder
+2) Run "repack_bin.py" via following command in the console (ensure you are in the correct folder):
+python repack_bin.py campaignCodeLocal_JP_ORIGINAL.bin campaignCodeLocal_JP.bin.json campaignCodeLocal_JP.bin
+(Make sure you have Python installed)
+3) Paste the obtained campaignCodeLocal_JP.bin into the zip-folder BAEC7400.zip, and paste the zip folder into the extracted archive folder
+
+CAUSE OF PROBLEMS:
+
+extract-v8/repack-v8 is the only command handling binary files.
+Missing bytes are observed for each entry causing non-funcioning
+gift-code redeeming in-game.

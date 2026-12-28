@@ -1,0 +1,20 @@
+Temporary Solution for fixing repack issues with D84ACC00.dat:
+
+DISCLAIMER: The script was generated via Claude Code.
+If you are unsure about its functions, the code can be simply viewed via
+a text editor. This is only supposed to be a temporary solution as long as
+tdmfscripteditor is not able to correctly repack D84ACC00.dat.
+
+1) Ensure that D84ACC00.dat and D84ACC00.dat.json (with edited names) are in the same folder
+2) Run "repack_D84ACC00.py" via following command in the console (ensure you are in the correct folder):
+python repack_D84ACC00.py
+(Make sure you have Python installed)
+3) Paste the obtained D84ACC00_fixed.dat into the archive's folder, and rename it back to D84ACC00.dat
+
+CAUSE OF PROBLEMS:
+
+extract-v3/repack-v3 is the most promising command, as the underlying
+dat file contains pointer for voiced text (voiced Denpa Men names) and
+that command can already handle voiced text. But extracting and repacking
+leads to enourmous byte differences between original and repacked file
+(without any edits)

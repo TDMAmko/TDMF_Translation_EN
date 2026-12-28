@@ -1013,28 +1013,14 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} appeared!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} is not\naffected",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +} appeared!",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} appeared!",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "<1ċ\u0001>{3, name, +} appeared!",
+			"text_contents": "<1ċ\u0001>{3, name, +} are not\naffected",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1048,7 +1034,21 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +} is not\naffected",
+			"text_contents": "<1ċ\u0001>{3, name, +} are not\naffected",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "<1ĉ\u0001>{3, name, +} is not\naffected",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "<1ċ\u0001>{3, name, +} are not\naffected",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2203,14 +2203,14 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +}✀猀 爀攀猀椀猀琀愀挀攀 琀漀 猀琀愀琀਀愀戀渀漀爀洀愀氀椀琀椀攀猀 搀攀挀爀攀愀猀攀搀",
+			"text_contents": "<1ĉ\u0001>{3, name, +} stat resistance\ndecreased",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +}✀猀 爀攀猀椀猀琀愀挀攀 琀漀 猀琀愀琀਀愀戀渀漀爀洀愀氀椀琀椀攀猀 搀攀挀爀攀愀猀攀搀",
+			"text_contents": "<1ċ\u0001>{3, name, +} stat resistance\ndecreased",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2231,14 +2231,14 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +}'s stats increased",
+			"text_contents": "<1ĉ\u0001>{3, name, +}'s stats increase\nblocked",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +}'s stats increased",
+			"text_contents": "<1ċ\u0001>{3, name, +}'s stats increase\nblocked",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6018,7 +6018,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +} is now more resistant\nto Dragon type attacks!",
+			"text_contents": "<1ċ\u0001>{3, name, +} are now more resistant\nto Dragon type attacks!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6704,7 +6704,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +} is now more resistant\nto Beast type attacks!",
+			"text_contents": "<1ċ\u0001>{3, name, +} are now more resistant\nto Beast type attacks!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6844,7 +6844,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ċ\u0001>{3, name, +} is now more resistant\nto Demon type attacks!",
+			"text_contents": "<1ċ\u0001>{3, name, +} are now more resistant\nto Demon type attacks!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7341,7 +7341,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7369,7 +7369,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7397,7 +7397,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7425,7 +7425,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7453,7 +7453,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7649,7 +7649,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWhite Breath",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nShiny Breath",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -8461,7 +8461,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -8517,7 +8517,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9119,7 +9119,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9763,7 +9763,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9791,7 +9791,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9819,7 +9819,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9847,7 +9847,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9889,7 +9889,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9945,7 +9945,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -10463,7 +10463,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nThunder Blast!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} licked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -10491,7 +10491,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nThunder Blast!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} licked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -10533,7 +10533,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nThunder Blast!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} licked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -10575,7 +10575,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nThunder Blast!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} licked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -13823,7 +13823,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBright Sword!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nIce Blade!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -17057,7 +17057,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} gave a\nthoughtful look!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nIce Laser!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -17547,7 +17547,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} gave a\nthoughtful look!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nIce Laser!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -18737,7 +18737,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Squid Arrow!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nLightning Arrow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -18863,7 +18863,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Squid Arrow!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nLightning Arrow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -18891,7 +18891,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Gentle Breeze!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGentle Breeze!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -19017,7 +19017,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Squid Arrow!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nLightning Arrow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -19143,7 +19143,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Squid Arrow!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nLightning Arrow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -19913,7 +19913,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} changed\nelement!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} changed\nhis attributes!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -20319,7 +20319,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Ripped Sword!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nDeflection Stance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -21985,7 +21985,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used lullaby!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used Lullaby!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -22181,7 +22181,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used lullaby!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used Lullaby!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -23357,7 +23357,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Ripped Sword!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nDeflection Stance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -24883,7 +24883,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Super Electric\nCharge!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used Super Electric\nDischarge!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -25485,7 +25485,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} slapped\nyou hard!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} whacked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -25569,7 +25569,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} slapped\nyou hard!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} whacked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -25639,7 +25639,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} slapped\nyou hard!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} whacked you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -26549,7 +26549,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} sharpened\nher teeth!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} sliced at you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -29559,7 +29559,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used White Breath!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used Shiny Breath!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -29979,7 +29979,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cast\na divine spell!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} chanted\na thunder spell!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31267,7 +31267,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31295,7 +31295,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31379,7 +31379,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31463,7 +31463,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31491,7 +31491,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31533,7 +31533,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -31771,7 +31771,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used White Breath!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used Shiny Breath!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -33787,7 +33787,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -33885,7 +33885,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -34361,7 +34361,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "What's wrong? Don't want to be\ncovered in darkness like this?",
+			"text_contents": "What's wrong? You don't mind\nbeing burned to a crisp?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -34753,7 +34753,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -34781,7 +34781,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -34865,7 +34865,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -34949,7 +34949,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35033,7 +35033,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35117,7 +35117,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35257,7 +35257,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35355,7 +35355,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} caused\na gentle breeze",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGentle Breeze!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35481,7 +35481,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} caused\na gentle breeze",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGentle Breeze!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -35621,7 +35621,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} caused\na gentle breeze",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGentle Breeze!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36041,7 +36041,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGreat Insecticides!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}\nthrew a giant fireball!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36755,7 +36755,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36825,7 +36825,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36853,7 +36853,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36867,7 +36867,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWindmill Dance!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal Dance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36909,7 +36909,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36937,7 +36937,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36951,7 +36951,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWindmill Dance!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal Dance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -36993,7 +36993,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -37063,7 +37063,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -42327,7 +42327,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -42411,7 +42411,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Ripped Sword!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nDeflection Stance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43195,7 +43195,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nPressure Press!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}put\npressure on you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43405,7 +43405,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nPressure Press!",
+			"text_contents": "<1ĉ\u0001>{3, name, +}put\npressure on you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43517,7 +43517,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} came\nback to life",
+			"text_contents": "<1ĉ\u0001>{3, name, +} revitalized",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43657,7 +43657,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nFire Seeds!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} spew\nfire seeds!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43755,7 +43755,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cracked!\nTheir defense was obliterated!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} guard itself!\nDefense is now prioritized!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43825,7 +43825,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cracked!\nTheir defense was obliterated!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} guard itself!\nDefense is now prioritized!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -43923,7 +43923,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cracked!\nTheir defense was obliterated!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} guard itself!\nDefense is now prioritized!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44021,7 +44021,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cracked!\nTheir defense was obliterated!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} guard itself!\nDefense is now prioritized!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44077,7 +44077,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} cracked!\nTheir defense was obliterated!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} guard itself!\nDefense is now prioritized!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44147,7 +44147,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44203,7 +44203,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44259,7 +44259,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44301,7 +44301,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44343,7 +44343,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44357,49 +44357,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWindmill Dance!",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} exploded!",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "",
-			"hasEntryInOffsetOffsets": true,
-			"noTerminator": false,
-			"manualOffset": 0,
-			"hasManualOffset": false
-		},
-		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWindmill Dance!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal Dance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44427,7 +44385,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -44441,7 +44399,49 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWindmill Dance!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal Dance!",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "<1ĉ\u0001>{3, name, +} exploded!",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "",
+			"hasEntryInOffsetOffsets": true,
+			"noTerminator": false,
+			"manualOffset": 0,
+			"hasManualOffset": false
+		},
+		{
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal Dance!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45267,7 +45267,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45337,7 +45337,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45407,7 +45407,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used Dive!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} glared!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45589,7 +45589,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} charged\ntowards you!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} struck you!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45687,7 +45687,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nInferno Return!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nInfernal Flames!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45743,7 +45743,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWind Wave!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nSkill Seal!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45925,7 +45925,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} charged\ntowards you!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} struck you!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -45953,7 +45953,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nInferno Return!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nInfernal Flames!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -46233,7 +46233,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -46289,7 +46289,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -46331,7 +46331,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nGiant Bang!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nMysterious Sonic Wave!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -46345,7 +46345,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<1ĉ\u0001>{3, name, +} used\nWing Slap!",
+			"text_contents": "<1ĉ\u0001>{3, name, +} used\nBody Blow!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

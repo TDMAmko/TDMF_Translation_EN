@@ -89,7 +89,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hey! Isn't this an {9, MonsterParameter, +}<2耀>{3, name, +}?\nHe is pretty quick!",
+			"text_contents": "Hey! Isn't this an <17\u0003>{9, MonsterParameter, +}<2耀>{3, name, +}?\nHe is pretty quick!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

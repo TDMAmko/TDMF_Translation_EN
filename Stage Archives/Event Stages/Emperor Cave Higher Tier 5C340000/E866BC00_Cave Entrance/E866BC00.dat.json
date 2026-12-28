@@ -19,7 +19,7 @@
 	},
 	"text_info": [
 		{
-			"text_contents": "この<18\u0000>階段<19\u0000>かいだん<1:\u0000>を<18\u0000>降<19\u0000>お<1:\u0000>りてどうくつに<18\u0000>入<19\u0000>はい<1:\u0000>ると\nここには<18\u0000>帰<19\u0000>かえ<1:\u0000>って<18\u0000>来<19\u0000>こ<1:\u0000>られなくなりますよ。<1\"\u0000>\n<18\u0000>必要<19\u0000>ひつよう<1:\u0000>なものがあったら\n<18\u0000>今<19\u0000>いま<1:\u0000><18\u0000>買<19\u0000>か<1:\u0000>って<18\u0000>行<19\u0000>い<1:\u0000>ってくださいね。",
+			"text_contents": "If go down stairs, enter cave,\ncan not come back here.<1\"\u0000>\nIf need anything, please\nbuy here before go.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -33,7 +33,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "この<18\u0000>先<19\u0000>さき<1:\u0000>のどうくつは<18\u0000>景色<19\u0000>けしき<1:\u0000>や<18\u0000>現<19\u0000>あらわ<1:\u0000>れるモンスターが\nときどき<18\u0000>変化<19\u0000>へんか<1:\u0000>する<18\u0000>不<19\u0000>ふ<1:\u0000><18\u0000>思<19\u0000>し<1:\u0000><18\u0000>議<19\u0000>ぎ<1:\u0000>な<18\u0000>場所<19\u0000>ばしょ<1:\u0000>らしい。<1\"\u0000>\n<18\u0000>風属性<19\u0000>かぜぞくせい<1:\u0000>モンスターが<18\u0000>出現<19\u0000>しゅつげん<1:\u0000>する<18\u0000>遺跡<19\u0000>いせき<1:\u0000>や\n<18\u0000>電気<19\u0000>でんき<1:\u0000>の<18\u0000>神殿<19\u0000>しんでん<1:\u0000>のような<18\u0000>場所<19\u0000>ばしょ<1:\u0000>に<18\u0000>出<19\u0000>で<1:\u0000>るようだ。<1\"\u0000>\nキミもこの<18\u0000>先<19\u0000>さき<1:\u0000>に<18\u0000>行<19\u0000>い<1:\u0000>くなら<18\u0000>準備<19\u0000>じゅんび<1:\u0000>をしっかりとね。\n……まったく、このどうくつは<18\u0000>興味<19\u0000>きょうみ<1:\u0000>が<18\u0000>尽<19\u0000>つ<1:\u0000>きないよ。",
+			"text_contents": "Cave ahead, mysterious place,\nscenery and monsters who<1\"\u0000>\nappear, change time to time.\nAccording to someone else,<1\"\u0000>\nwho go there recently,\nstructure changed again.<1\"\u0000>\nBeside ruins region,\ninherited by wind-type monster,<1\"\u0000>\nalso electricity temple\narea reported.<1\"\u0000>\nIf go further, make sure,\nwell prepared.<1\"\u0000>\nMe honest, this cave never\nfail, amaze me.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -47,7 +47,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>何度<19\u0000>なんど<1:\u0000>かどうくつに<18\u0000>入<19\u0000>はい<1:\u0000>っているけど\nどうも<18\u0000>毎回<19\u0000>まいかい<1:\u0000>、<18\u0000>違<19\u0000>ちが<1:\u0000>うところに<18\u0000>出<19\u0000>で<1:\u0000>ている<18\u0000>気<19\u0000>き<1:\u0000>がする。<1\"\u0000>\n<18\u0000>階段<19\u0000>かいだん<1:\u0000>を<18\u0000>降<19\u0000>お<1:\u0000>りたら、<18\u0000>来<19\u0000>き<1:\u0000>た<18\u0000>階段<19\u0000>かいだん<1:\u0000>は<18\u0000>無<19\u0000>な<1:\u0000>くなってるし\nこのどうくつ……<18\u0000>気<19\u0000>き<1:\u0000><18\u0000>味<19\u0000>み<1:\u0000>が<18\u0000>悪<19\u0000>わる<1:\u0000>いぜ。",
+			"text_contents": "Me been to cave several times\nnow, but for some reason,<1\"\u0000>\nevery single time, when\ngo, end up in different place.<1\"\u0000>\nWhen take stairs down,\njust disappear next floor.<1\"\u0000>\nThis cave, really creepy...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -61,7 +61,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "ここは、つい<18\u0000>最近<19\u0000>さいきん<1:\u0000>みつかった<18\u0000>場所<19\u0000>ばしょ<1:\u0000>なんだが\nどこにつながっているんだろうか？",
+			"text_contents": "This place, just recently\ndiscovered. But me wonder,<1\"\u0000>\nwhere lead to?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -75,7 +75,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<18\u0000>途中<19\u0000>とちゅう<1:\u0000>まで<18\u0000>進<19\u0000>すす<1:\u0000>んだんだが\n<18\u0000>強<19\u0000>つよ<1:\u0000>いヤツがいたから<18\u0000>逃<19\u0000>に<1:\u0000>げ<18\u0000>帰<19\u0000>かえ<1:\u0000>ってきたんだ！<1\"\u0000>\n「<17\u0003>{5, ItemData, +}<2\u001E耀>{3, name, +}」があって、<18\u0000>助<19\u0000>たす<1:\u0000>かったぜ。\nお<18\u0000>前<19\u0000>まえ<1:\u0000>も<18\u0000>持<19\u0000>も<1:\u0000>っておいた<18\u0000>方<19\u0000>ほう<1:\u0000>がいいぞ！",
+			"text_contents": "Made it partway through cave,\nbut encountered very strong<1\"\u0000>\nenemy. Me decided, run\naway and come back!<1\"\u0000>\nHad \"<17\u0003>{5, ItemData, +}<2\u001E耀>{3, name, +}\" with me, really\nsaved me! You too, should get<1\"\u0000>\nfew of those!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

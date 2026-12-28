@@ -61,7 +61,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "My name is <1Č\u0000>.<1\"\u0000>\nI am a Denpa Man. We swirl around\nradio waves in your world.",
+			"text_contents": "My name is <1Č\u0000>.<1\"\u0000>\nI am a Denpa Man. We swirl\naround radio waves<1\"\u0000>\nin your world.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -173,7 +173,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "If you could help me getting\nthis equipment!<1\"\u0000>\nI'm too anxious to do\nthis all by myself...alone...",
+			"text_contents": "If you could help me get\nthis equipment!<1\"\u0000>\nI'm too anxious to do\nthis all by myself...alone...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -201,7 +201,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}. He is a special dwarf\nthat wants to help me, too.",
+			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}. He is a special\ndwarf that wants to<1\"\u0000>\nhelp me, too.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -313,7 +313,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Wait! We gather talk with<1\"\u0000>\nMr. Bill first who is\nstanding right there!",
+			"text_contents": "Wait! We gotta talk with<1\"\u0000>\nMr. Bill first who is\nstanding right there!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -369,7 +369,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Hello hello customer!\nMe see you very interested<1\"\u0000>\nin getting one of the islands!\nVery well choice! Good property!<1\"\u0000>\nYes, yes! Me see you very discerning\ncustomer, know what good is.<1\"\u0000>\nMe will give it to you for\nvery good terms even! Promise!",
+			"text_contents": "Hee hee! Hello hello customer!\nMe see you very interested<1\"\u0000>\nin getting one of the islands!\nWell choice! Good property!<1\"\u0000>\nYes, yes! Me see you very\ndiscerning customer, know<1\"\u0000>what good is.\nMe will give it to you for<1\"\u0000>\nvery good terms even! Promise!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -481,7 +481,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Thank you!\nNow I can adventure<1\"\u0000>\nwithout worrying to much!",
+			"text_contents": "Thank you!\nNow I can adventure<1\"\u0000>\nwithout worrying too much!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -509,7 +509,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I'll try my best to\nnot disapoint you!",
+			"text_contents": "I'll try my best to\nnot disappoint you!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -845,7 +845,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "As Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} already has\nsaid, we need a house for the island!",
+			"text_contents": "As Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} already has\nsaid, we need<1\"\u0000>\na house for the island!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -887,7 +887,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "It would be greate to have\na house on the island<1\"\u0000>\nas Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} already told us...",
+			"text_contents": "It would be great to have\na house on the island<1\"\u0000>\nas Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} already\ntold us...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -915,7 +915,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} is right!\nWe need a home on this island...",
+			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} is right!\nWe really need a home<1\"\u0000>\non this island...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -943,7 +943,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} has said it\nand I believe so it!<1\"\u0000>\nI don't think I want to live\non a place without a house...",
+			"text_contents": "Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} has said it\nand I think so too!<1\"\u0000>\nI don't think I want to live\non a place without a house...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -999,7 +999,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Alright, let's buid a house\nfor our new island! Let's go to<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2\u0007耀>{4, message}\nand meet Mr. <17\u0003>{8, MessageNpcName, +}<2\u000C耀>{4, message}!",
+			"text_contents": "Alright, let's build a house\nfor our new island! Let's go to<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2\u0007耀>{4, message}\nand meet Mr. <17\u0003>{8, MessageNpcName, +}<2\u000C耀>{4, message}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1041,7 +1041,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Yeah, we need to build\na house for our new base!<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2\u0007耀>{4, message}, there\nwe need to meet with Mr. <17\u0003>{8, MessageNpcName, +}<2\u000C耀>{4, message}!",
+			"text_contents": "Yeah, we need to build\na house for our new base!<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2\u0007耀>{4, message}, there\nwe need to meet with<1\"\u0000>\nMr. <17\u0003>{8, MessageNpcName, +}<2\u000C耀>{4, message}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1097,7 +1097,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Great, now have beatiful house\non island! Maybe now, want<1\"\u0000>\nadd interior to house?<1\"\u0000>\nCan buy many interior in \"Shops\"\nsection of \"Main Menu\"!",
+			"text_contents": "Great, now have beautiful house\non island! Maybe now, want<1\"\u0000>\nadd interior to house?<1\"\u0000>\nCan buy many interior in\n\"Shops\"section of \"Main Menu\"!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1111,7 +1111,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "New products, arrive regularly!\nCheck often, find more products!<1\"\u0000>\nWell, now me think,\ntime to leave...",
+			"text_contents": "New products, arrive regularly!\nCheck often, find new products!<1\"\u0000>\nWell, now me think,\ntime to leave...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1265,7 +1265,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I want to find the\nlegendary equipment in order to<1\"\u0000>\nget stronger and more powerful.\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, do you know<1\"\u0000>\nanything about it? I would\nbe really grateful about any<1\"\u0000>\ninformation regarding the legendary\nequipment!",
+			"text_contents": "I want to find the\nlegendary equipment in order to<1\"\u0000>\nget stronger and more powerful.\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, do you know<1\"\u0000>\nanything about it? I would\nbe really grateful about any<1\"\u0000>\ninformation regarding\nthe legendary equipment!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1335,7 +1335,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I heard that the so-called\nlegendary equipment will make<1\"\u0000>\nanyone stronger and powerful.\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, do you know<1\"\u0000>\nwhere I can find them?",
+			"text_contents": "I heard that the so-called\nlegendary equipment will make<1\"\u0000>\nanyone super strong.\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, do you know<1\"\u0000>\nwhere I can find them?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1895,7 +1895,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Very grateful for help!\nBut first, you do my favor<1\"\u0000>\nbefore me tell more\nabout legendary equipment.",
+			"text_contents": "Hee hee! Very grateful for\nhelp! But first, you do my<1\"\u0000>\nfavor before me tell more\nabout legendary equipment.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1909,7 +1909,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Ops! Me will tell more\nafter doing favor!<1\"\u0000>\nTravel to <17\u0003>{8, MessageMapName, +}<2\n耀>{4, message}\nand help village chief!",
+			"text_contents": "Oops! Me will tell more\nafter doing favor!<1\"\u0000>\nTravel to <17\u0003>{8, MessageMapName, +}<2\n耀>{4, message}\nand help village chief!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1937,7 +1937,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee!! Welcome back! From\nlook, can tell, monsters<1\"\u0000>\nwere mean to you. Maybe current\ngeneration to low to fight.<1\"\u0000>\nRecommend to reincarnate!",
+			"text_contents": "Hee hee!! Welcome back! From\nlook, can tell, monsters<1\"\u0000>\nwere mean to you. Maybe current\ngeneration too low to fight.<1\"\u0000>\nRecommend to reincarnate!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1951,7 +1951,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee!! Welcome back! Me\nheard, you were very successful<1\"\u0000>\nin <17\u0003>{8, MessageMapName, +}<2\n耀>{4, message}! Thanks\nto you, now have lots more<1\"\u0000>\nmoney...I mean villagers now can\nfarm again...",
+			"text_contents": "Hee hee!! Welcome back! Me\nheard, you were very successful<1\"\u0000>\nin <17\u0003>{8, MessageMapName, +}<2\n耀>{4, message}! Thanks\nto you, now have lots more<1\"\u0000>\nmoney...I mean villagers now\ncan farm again...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1993,7 +1993,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Me got good ears...Will tell\nyou were to find next<1\"\u0000>\nlegendary eqiupment! Not sure,\nif good idea, but...yes, yes!<1\"\u0000>\nThat is very good idea. Me\nworked very hard, to get this<1\"\u0000>\ninformation. For sake of\ncustomer, work very hard!",
+			"text_contents": "Me got good ears...Will tell\nwhere can find next<1\"\u0000>\nlegendary equipment! Not sure,\nif good idea, but...yes, yes!<1\"\u0000>\nThat is very good idea. Me\nworked very hard, to get this<1\"\u0000>\ninformation. For sake of\ncustomer, work very hard!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2007,7 +2007,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "According to a story, in ancient\ndesert there place called<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2\u0012耀>{4, message} where can find\nhelmet of very powerful king<1\"\u0000>\nfrom long time ago. If see\nhelmet, will immediately<1\"\u0000>\nrecognize as legendary\nequipment!!",
+			"text_contents": "According to a story, in\nancient desert there place<1\"\u0000>\ncalled <17\u0003>{8, MessageMapName, +}<2\u0012耀>{4, message} where can find\nhelmet of very powerful king<1\"\u0000>\nfrom long time ago. If see\nhelmet, will immediately<1\"\u0000>\nrecognize as legendary\nequipment!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2106,7 +2106,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Me not very sure if true.\nBut believe, worth checking out.",
+			"text_contents": "Me not very sure if true.\nBut think, worth checking out.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2148,7 +2148,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Were monstrs too\nstrong? Monsters in <17\u0003>{8, MessageMapName, +}<2\u0013耀>{4, message}<1\"\u0000>\n have ice attribute. If attack\nwith fire, might be easier.<1\"\u0000>\nAlso, make sure you have\nenough items to restore HP.",
+			"text_contents": "Hee hee! Were monsters too\nstrong? Monsters in <17\u0003>{8, MessageMapName, +}<2\u0013耀>{4, message}<1\"\u0000>\n have ice attribute. If attack\nwith fire, might be easier.<1\"\u0000>\nAlso, make sure you have\nenough items to restore HP.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2218,7 +2218,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Well, me not know any other clue\nso it could be good idea<1\"\u0000>\nto check it out, right?\nOh, by the way, the<1\"\u0000>\ndefenders there have wind\nwind attribute. Better prepare<1\"\u0000>\nagainst wind before\nyou go there!",
+			"text_contents": "Well, me not know any other\nclue, so it could be good idea<1\"\u0000>\nto check it out, right?\nOh, by the way, the<1\"\u0000>\ndefenders there have wind\nattribute. Better prepare<1\"\u0000>\nagainst wind before\nyou go there!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2246,7 +2246,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Welcome back! You look like you\nwere destroyed by wind<1\"\u0000>\nmonsters. Hee hee! Wind monsters\nweak to ice. But maybe<1\"\u0000>\nyou already know. Just telling\nyou in case you not know.",
+			"text_contents": "Welcome back! You look like you\nwere destroyed by wind<1\"\u0000>\nmonsters. Hee hee! They,\nweak to ice. But maybe<1\"\u0000>\nyou already know. Just telling\nyou in case you not know.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2260,7 +2260,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee!\nWelcome back.<1\"\u0000>\nYou got \"<17\u0003>{5, ItemData, +}<2ܷ耀>{3, name, +}\" earlier\nthen me expected.",
+			"text_contents": "Hee hee!\nWelcome back.<1\"\u0000>\nYou got \"<17\u0003>{5, ItemData, +}<2ܷ耀>{3, name, +}\" earlier\nthan me expected.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2302,7 +2302,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "About <17\u0003>{8, MessageMapName, +}<2\u001A耀>{4, message} me heard\nthere lots of treasures.<1\"\u0000>\nPretty sure can trust rumors\nabout legendary equipment there.",
+			"text_contents": "About <17\u0003>{8, MessageMapName, +}<2\u001A耀>{4, message} me heard\nthere lots of treasures.<1\"\u0000>\nMe sure, can trust rumors about\nlegendary equipment there.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2316,7 +2316,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<17\u0003>{8, MessageMapName, +}<2\u001A耀>{4, message} is place\nfull of dark and evil monsters!<1\"\u0000>\nBe sure, they not sweep you off!\nHee hee!",
+			"text_contents": "<17\u0003>{8, MessageMapName, +}<2\u001A耀>{4, message} is place\nfull of dark and evil monsters!<1\"\u0000>\nBe sure, they not sweep\nyou off! Hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2358,7 +2358,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Look like you got\nfifth legendary eqiupment.",
+			"text_contents": "Hee hee! Look like you got\nfifth legendary equipment.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2372,7 +2372,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Well...me very honest. Not think\nyou could get this far.<1\"\u0000>\nUh, yes. Very well done!",
+			"text_contents": "Well...me very honest. Not\nthink, you could get this far.<1\"\u0000>\nUh, yes. Very well done!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2400,7 +2400,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Actually, me heard some place\noffer very special trial. Uh, yes.",
+			"text_contents": "Actually, me heard some place\noffer very special trial.<1\"\u0000>\nUh, yes.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2442,7 +2442,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "You returned from\n<17\u0003>{8, MessageMapName, +}<2\u0016耀>{4, message} without success?<1\"\u0000>\nMaybe you let guard down?\nBe careful, monsters of all<1\"\u0000>\nattribute appear in tower.\nMake sure you perfectly prepared.",
+			"text_contents": "You returned from\n<17\u0003>{8, MessageMapName, +}<2\u0016耀>{4, message} without success?<1\"\u0000>\nMaybe you let guard down?\nBe careful, monsters of all<1\"\u0000>\nattribute appear in tower.\nMake sure you<1\"\u0000>\nperfectly prepared.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2470,7 +2470,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hm, what you...got all\nlegendary eqiupment!?",
+			"text_contents": "Hm, what you...got all\nlegendary equipment!?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2512,7 +2512,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Rumors say that i bring idol\nthere, can unlock new<1\"\u0000>\nseries of trials. To get\nmuch stronger, go to<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2@耀>{4, message} please.",
+			"text_contents": "Rumors say that if bring idol\nthere, can unlock new<1\"\u0000>\nseries of trials. To get\nmuch stronger, go to<1\"\u0000>\n<17\u0003>{8, MessageMapName, +}<2@耀>{4, message} please.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2554,7 +2554,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Um, what was that strange sound?\n...It sounds like it's coming<1\"\u0000>\nfrom a very far away place.\n",
+			"text_contents": "Um, what's that strange sound?\n...It sounds like it's coming<1\"\u0000>\nfrom a very far away place.\n",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2568,7 +2568,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Um, what was that? It sounds\nlike it's coming from far away...",
+			"text_contents": "Um, what was that? It sounds\nlike it's coming from<1\"\u0000>\nfar away...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2624,7 +2624,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hmm? What was that strange noise\nI just heard? I think it's<1\"\u0000>\ncoming from very far away...",
+			"text_contents": "Hmm? What's that strange noise\nI just heard? I think it's<1\"\u0000>\ncoming from very far away...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2666,7 +2666,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Listen! I hear that the sound is\ngetting closer and closer!",
+			"text_contents": "Listen! I hear that the sound\nis getting closer and closer!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2778,7 +2778,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh no...Me not have anything else\ngood to say, you know!<1\"\u0000>\nPlease just listen, what me\nhave to say, okay?",
+			"text_contents": "Oh no...Me not have anything\nelse good to say, you know!<1\"\u0000>\nPlease just listen, what me\nhave to say, okay?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2946,7 +2946,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oops, me almost forgot! Here,\nsome souvenirs from my vacation<1\"\u0000>\nas thank you for your\ncorporation...er, me mean help.",
+			"text_contents": "Oops, me almost forgot! Here,\nsome souvenirs from my vacation<1\"\u0000>\nas thank you for your\ncooperation...er, me mean help.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -2988,7 +2988,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! You find what me asked\nfor? If have already collected<1\"\u0000>\nall legendary eqiupment, me sure\nyou will not have much<1\"\u0000>\ntrouble with finding package.",
+			"text_contents": "Hee hee! You find what me asked\nfor? If have already collected<1\"\u0000>\nall legendary equipment, me\nsure you will not have much<1\"\u0000>\ntrouble with finding package.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3058,7 +3058,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Please wait! I've got a question\nfor you, Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}!",
+			"text_contents": "Please wait! I've got a\nquestion for you, Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3072,7 +3072,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Please wait! I would like to ask\nyou something, Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}!",
+			"text_contents": "Please wait! I would like to\nask you something, Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3128,7 +3128,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Please wait! I need to ask you\nsomething as information-expert.",
+			"text_contents": "Please wait! I need to ask you\nsomething as an<1\"\u0000>\ninformation-expert.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3226,7 +3226,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I've been asked to find those\nthings called orb. I was wondering<1\"\u0000>\nif you are aware of any rumors\nsurrounding orbs?",
+			"text_contents": "I've been asked to find those\nthings called orb. I was<1\"\u0000>\nwondering if you are aware\nof any rumors<1\"\u0000>\nsurrounding orbs?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3240,7 +3240,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "So, I was asked to look for orbs.\nHave you heard anything about it?",
+			"text_contents": "So, I was asked to look for\norbs. Have you heard<1\"\u0000>\nanything about it?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3268,7 +3268,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Do you know what the orbs are?\nI was asked to look for them.<1\"\u0000>\nBut I've no clue where they\ncould be...that's the problem...",
+			"text_contents": "Do you know what the orbs are?\nI was asked to look for them.<1\"\u0000>\nBut I've no clue where they\ncould be...<1\"\u0000>\nAnd that's the problem...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3282,7 +3282,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hmm, so about orbs...<1\"\u0000>\nYou mean the legendary stones,\nunder control of the fairys?",
+			"text_contents": "Hmm, so about orbs...<1\"\u0000>\nYou mean the legendary stones,\nunder control of the fairies?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3324,7 +3324,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I don't know more about it then\nyou, but I think that's probably<1\"\u0000>\nwhat I meant to ask for.",
+			"text_contents": "I don't know more about it than\nyou, but I think that's<1\"\u0000>\nprobably what I meant\nto ask for.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3338,7 +3338,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Well, I don't know much about it\nmyself but I think that's what<1\"\u0000>\nit probably means.",
+			"text_contents": "Well, I don't know much about\nit myself but I think that's<1\"\u0000>\nwhat it probably means.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3380,7 +3380,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I'm the one asking the questions.\nWell, but that could be it.",
+			"text_contents": "I'm the one asking the\nquestions. Well, but that<1\"\u0000>\ncould be it.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3394,7 +3394,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Well, I'm the one supposed to be\nasking...but I think you<1\"\u0000>\nshould be right.",
+			"text_contents": "Well, I'm the one supposed to\nbe asking...but I think you<1\"\u0000>\nshould be right.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3464,7 +3464,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Even Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} doesn't know.\nBut I don't know anything either!",
+			"text_contents": "Even Mr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} doesn't know.\nBut I don't know<1\"\u0000>\nanything either!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3898,7 +3898,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "If want go to <17\u0003>{8, MessageMapName, +}<2耀>{4, message},\nbetter go to to\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"<1\"\u0000>\nfirst. There, can hear rumors\nsome dwarfs, seeing Fairys.<1\"\u0000>\nHee hee!",
+			"text_contents": "If want go to <17\u0003>{8, MessageMapName, +}<2耀>{4, message},\nbetter go to\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"<1\"\u0000>\nfirst. There, can hear rumors\nsome dwarfs, seeing fairies.<1\"\u0000>\nHee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3926,7 +3926,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee!\nYou found <17\u0003>{8, MessageMapName, +}<2耀>{4, message}?<1\"\u0000>\nMe sure, dwarf people in\n<17\u0003>{8, MessageMapName, +}<2耀>{4, message} know<1\"\u0000>\nmore about fairies, so me think,\ngood idea, ask them for help.",
+			"text_contents": "Hee hee!\nYou found <17\u0003>{8, MessageMapName, +}<2耀>{4, message}?<1\"\u0000>\nMe sure, dwarf people in\n<17\u0003>{8, MessageMapName, +}<2耀>{4, message} know<1\"\u0000>\nmore about fairies, so think,\ngood idea, ask them for help.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3968,7 +3968,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Yes! She told me where I can find\none orb! Mr. \n<17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, do you know<1\"\u0000>\nsomething about the\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
+			"text_contents": "Yes! She told me where I can\nfind one orb! Mr. \n<17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message},<1\"\u0000>\ndo you know something about the\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -3982,7 +3982,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Yes, I did! She told us where we\ncan find one of the orbs!<1\"\u0000>\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, are you familiar\nwith the \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
+			"text_contents": "Yes, I did! She told us where\nwe can find one of the orbs!<1\"\u0000>\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, are you familiar\nwith the \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4010,7 +4010,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Yes, I did! She told me where to\nfind one of the orbs!<1\"\u0000>\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, have you heard\nof the \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
+			"text_contents": "Yes, I did! She told me where\nto find one of the orbs!<1\"\u0000>\nMr. <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}, have you heard\nof the \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4066,7 +4066,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Yes, yes! Of course! This very\nspecial place where dwarfs and<1\"\u0000>\nlive together in peace. Me\nvisited the place on my vacation!<1\"\u0000>\nHee hee! Can get to\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"\nby passing \"<17\u0003>{8, MessageMapName, +}<25耀>{4, message}\".<1\"\u0000>\nHee hee!",
+			"text_contents": "Yes, yes! Of course! This very\nspecial place where dwarfs and<1\"\u0000>\ndragons live together in peace.\nMe visited place on vacation!<1\"\u0000>\nHee hee! Can get to\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"\nby passing \"<17\u0003>{8, MessageMapName, +}<25耀>{4, message}\".<1\"\u0000>\nHee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4136,7 +4136,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I plant to go to a place called\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\". Apparently,<1\"\u0000>\nthe next Orb is there.",
+			"text_contents": "I plan to go to a place called\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\". Apparently,<1\"\u0000>\nthe next Orb is there.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4262,7 +4262,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Looks like, have\ntough time. If prepare thoroughly,<1\"\u0000>\ncustomer will be fine.\n...Probably.",
+			"text_contents": "Hee hee! Looks like, have\ntough time. If prepare<1\"\u0000>\nthoroughly, customer will\nbe fine....Probably.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4276,7 +4276,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Welcome back!<1\"\u0000>\nCustomer finally managed,\nget hands on Orb this time?<1\"\u0000>\n...Wait, so this time, thing\nyou got, was stolen from you!?<1\"\u0000>\nThis crazy. One misfortune\nafter another. Me can imagine<1\"\u0000>\nhow feel. Yes, yes! So, you want\nget thing back of course, right?",
+			"text_contents": "Hee hee! Welcome back!<1\"\u0000>\nCustomer finally managed,\nget hands on Orb this time?<1\"\u0000>\n...Wait, so this time, thing\nyou got, was stolen from you!?<1\"\u0000>\nThis crazy. One misfortune\nafter another. Me can imagine<1\"\u0000>\nhow feel. Yes, yes! So, want\nget thing back, right?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4374,7 +4374,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Of course. I suppose i have",
+			"text_contents": "Of course. I suppose I have to.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4808,7 +4808,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I don't get it! Plus, this\nthere's no clues either.",
+			"text_contents": "I don't get it! Plus, this\nthere's no clues.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -4920,7 +4920,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Okay! Let's train around\nhere in some places<1\"\u0000>\nto until <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} comes back!",
+			"text_contents": "Okay! Let's train around\nhere in some places<1\"\u0000>\nuntil <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message} comes back!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5256,7 +5256,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, I'm soryy. I almost\nforgot...",
+			"text_contents": "Oh, I'm sorry. I almost\nforgot...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5410,7 +5410,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Um, have you also just heard\nsome strange sound?<1\"\u0000>\nIt sounded...quiet familiar!?",
+			"text_contents": "Um, have you also just heard\nsome strange sound?<1\"\u0000>\nIt sounded...quite familiar!?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5438,7 +5438,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Huh? What was that? I heard\na weird sound...<1\"\u0000>\nThough...it sounded\nquiet familiar, didn't it?",
+			"text_contents": "Huh? What was that? I heard\na weird sound...<1\"\u0000>\nThough...it sounded\nquite familiar, didn't it?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5522,7 +5522,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Look! He'll be here any minute!!",
+			"text_contents": "Look! He'll be here\nany minute!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5536,7 +5536,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Ah! He'salmost here!!",
+			"text_contents": "Ah! He's almost here!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5606,7 +5606,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Seriously...can't they out there\nbe a little quieter?",
+			"text_contents": "Seriously...can't they be a\nlittle quieter out there?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5690,7 +5690,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, alright, it's been a while...\n......<17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}...correct?<1\"\u0000>\nSomehow, it seems like<1\"\u0000>\nyou changed a bit. You give\noff a different vibe, don't you?",
+			"text_contents": "Oh, alright, it's been a\nwhile<17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}...correct?<1\"\u0000>\nSomehow, it seems like\nyou changed a bit. You give\noff a different<1\"\u0000>\nvibe, don't you?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5774,7 +5774,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Wait, <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +} - have you\ngathered any information about<1\"\u0000>\nher whereabouts? Or maybe\nabout the locatioin of<1\"\u0000>\nthe <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}!?",
+			"text_contents": "Wait, <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +} - have you\ngathered any information about<1\"\u0000>\nher whereabouts? Or maybe\nabout the location of<1\"\u0000>\nthe <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}!?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5788,7 +5788,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Wait, about the <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +} - do you\nknow where she is now?<1\"\u0000>\nDo you also perhaps have\nany clues about the <1\"\u0000>\nthe <17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}?",
+			"text_contents": "Wait, about the <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +} -\ndo you know where she is now?<1\"\u0000>\nDo you also perhaps have\nany clues about the <1\"\u0000>\n<17\u0003>{5, ItemData, +}<2Ö耀>{3, name, +}?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5872,7 +5872,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "No, no, neither me know. Really\ndid very best, look for<1\"\u0000>\ninformation though, hee hee.\nBut this time, have new<1\"\u0000>\ninformation about powering\nup customer. Me imagine, already<1\"\u0000>\nhave used Spirit Shrine before...\nNow, apparently, weird being,<1\"\u0000>\ncalled \"Incarnation of Wind\"\nappear, can further unleash<1\"\u0000>\npower of shrine.",
+			"text_contents": "No, no, neither me know. Really\ndid very best, look for<1\"\u0000>\ninformation though, hee hee.\nBut this time, have new<1\"\u0000>\ninformation about powering\nup customer. Me imagine,<1\"\u0000>\nalready used Spirit Shrine\nbefore... Now, apparently,<1\"\u0000>\nweird being,called\n\"Incarnation of Wind\"<1\"\u0000>\nappear, can further unleash\npower of shrine.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5886,7 +5886,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "...So this means Denpa Men\ncan actually reach the<1\"\u0000>\n8th generation? That would be\na great help against the <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
+			"text_contents": "...So this means Denpa Men\ncan actually reach the<1\"\u0000>\n8th generation? That would be\na great help against<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5928,7 +5928,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "...So we might actually be able\nto make 8th-generation Denpa men!?<1\"\u0000>\nThey'll probably be a great\nally to help us fight<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
+			"text_contents": "...So we might actually be able\nto make 8th-generation<1\"\u0000>\nDenpa Men!? They'll probably be\na great ally to help us fight<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5942,7 +5942,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "...So this means Denpa Men\ncan actually reach the<1\"\u0000>\n8th generation? That would be\na great help against the <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
+			"text_contents": "...So this means Denpa Men\ncan actually reach the<1\"\u0000>\n8th generation? That would be\na great help against<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -5956,7 +5956,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "...So this means, 8th generation\nDenpa Men are actually possible?<1\"\u0000>\nAmazing! They'll probably be\na great ally against <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
+			"text_contents": "...So 8th generation Denpa Men\nare actually a thing?<1\"\u0000>\nAmazing! They'll probably be\na great ally against <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6054,7 +6054,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Welcome back.\nLook like, run into the<1\"\u0000>\nIncarnation of Wind. Me felt,\nwhole island lit up again!<1\"\u0000>\nWhy not head over Spirit Shrine,\nand become 8th generation<1\"\u0000>\nDenpa Man? Hee hee.",
+			"text_contents": "Hee hee! Welcome back.\nLook like, run into the<1\"\u0000>\nIncarnation of Wind. Me felt,\nwhole island lit up again!<1\"\u0000>\nWhy not head over Spirit Shrine\nand become 8th generation<1\"\u0000>\nDenpa Man? Hee hee.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6180,7 +6180,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "By way, changing subject little\nbit, got some new insider<1\"\u0000>\ninformation. Apparently, beside\nIncarnation of Wind, an<1\"\u0000>\nIncarnation of Fire exists, in\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\". This<1\"\u0000>\nIncarnation have ability,\ncalled \"Eyes of Thousand Miles\".<1\"\u0000>\nCan watch all over world\nwith its eyes. With such<1\"\u0000>\nhandy eyes, should easily know\nwhere Orb is too? Hee hee!",
+			"text_contents": "By way, changing subject little\nbit, got some new insider<1\"\u0000>\ninformation. Apparently, beside\nIncarnation of Wind, an<1\"\u0000>\nIncarnation of Fire exists, in\n\"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\". This<1\"\u0000>\nIncarnation have ability,\n\"Eyes of Thousand Miles\".<1\"\u0000>\nCan watch all over world\nwith its eyes. With such<1\"\u0000>\nhandy eyes, should easily know\nwhere Orb is too? Hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6432,7 +6432,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<17\u0003>{8, MessageMapName, +}<2耀>{4, message} is as hot as\nname already says, so me think,<1\"\u0000>\ntake precautions against heat\nessential. Now, me thinking<1\"\u0000>\nthis, reminds me of trip recently,\nwent to very hot place.<1\"\u0000>\nSun shining, so bright...\nHee hee!",
+			"text_contents": "<17\u0003>{8, MessageMapName, +}<2耀>{4, message} is as hot as\nname already says, so me think,<1\"\u0000>\ntake precautions against heat\nessential. Now, me thinking<1\"\u0000>\nthis, reminds me of trip\nrecently, went to very hot<1\"\u0000>\nplace. Sun shining, so\nbright... Hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6502,7 +6502,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Ah, here you are!\nYou are the Denpa Man<1\"\u0000>\nwho received the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +}.\nHere is a message from<1\"\u0000>\nthe Incarnation of Water:\nIt seems that the possession<1\"\u0000>\nof the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +}, grants Denpa Men\nthe power of the \"Holy\" aura.<1\"\u0000>\nIf this has caught your\ninterest, go to the<1\"\u0000>\nSpirit Shrine. That's it!\nSee you then!",
+			"text_contents": "Ah, here you are!\nYou are the Denpa Man<1\"\u0000>\nwho received the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +}.\nHere is a message from<1\"\u0000>\nthe Incarnation of Water:\nIt seems that the possession<1\"\u0000>\nof the <17\u0003>{5, ItemData, +}<2Ô耀>{3, name, +}, grants\nDenpa Men the power of<1\"\u0000>\nthe \"Holy\" aura. If this has\ncaught your interest, go to the<1\"\u0000>\nSpirit Shrine. That's it!\nSee you then!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6544,7 +6544,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Hee hee! Welcome back.<1\"\u0000>\nAs expected from customer!\nYou defeat <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!<1\"\u0000>\n...Wait, managed to escape?\nMee see...escaped to \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\"...<1\"\u0000>\nThis place, where <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}\nknown to be sealed before.<1\"\u0000>\nTo run to such place. Me\nguess, there no turning back.<1\"\u0000>\nDear customer! Just one\nmore step, hee hee!",
+			"text_contents": "Hee hee! Welcome back.<1\"\u0000>\nAs expected from customer!\nYou defeat <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}!!<1\"\u0000>\n...Wait, managed to escape?\nMe see...escaped to \"<17\u0003>{8, MessageMapName, +}<2耀>{4, message}\".<1\"\u0000>\nThis place, where <17\u0003>{9, MonsterParameter, +}<2»耀>{3, name, +}\nknown to be sealed before.<1\"\u0000>\nTo run to such place. Me\nguess, there no turning back.<1\"\u0000>\nDear customer! Just one\nmore step, hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6558,7 +6558,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<17\u0003>{8, MessageMapName, +}<2耀>{4, message} said to be place,\nwhere dwarfs get send,<1\"\u0000>\ncommit bed things during\nlifetime, will fall there<1\"\u0000>\nas punishment. For person like\nme, not need worry, me work<1\"\u0000>\nhard and in healthy manner,\nme save from there, hee hee!",
+			"text_contents": "<17\u0003>{8, MessageMapName, +}<2耀>{4, message} said to be place,\nwhere dwarfs get send,<1\"\u0000>\ncommit bad things during\nlifetime, will fall there<1\"\u0000>\nas punishment. For person like\nme, not need worry, me work<1\"\u0000>\nhard and in healthy manner,\nme save from there, hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6600,7 +6600,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "And here, another piece of\nadvice. Thanks to you, world<1\"\u0000>\nnow saved! Please continue\nadventures. There, sill new<1\"\u0000>\nchallenges waiting\nfor you, hee hee!<1\"\u0000>\n[NOTE FROM TRA",
+			"text_contents": "And here, another piece of\nadvice. Thanks to you, world<1\"\u0000>\nnow saved! Please continue\nadventures. There, still new<1\"\u0000>\nchallenges waiting\nfor you, hee hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6614,7 +6614,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Okay, this all from me.\nMe, wish best in endeavors.<1\"\u0000>\nHee hee!<1\"\u0000>\nNOTE FROM TRANSLATOR:\nThis is the end of the<1\"\u0000>\ntranslation v.0.3 of TDMF!\nA full translation is now in<1\"\u0000>\nwork which will take its\ntime. If you want to contribute<1\"\u0000>\nto it, join The Digipelago\nor Digitown Discord Server<1\"\u0000>\nfor more info!\nThank you for playing!<1\"\u0000>\nTranslation by Amko<1\"\u0000>\nand NerduMiner with the help\nof Star!",
+			"text_contents": "Okay, this all from me.\nMe, wish best in endeavors.<1\"\u0000>\nHee hee!<1\"\u0000>\nNOTE FROM TRANSLATOR:\nThis is the end of the<1\"\u0000>\ntranslation v.0.3 of TDMF!\nA full translation is now in<1\"\u0000>\nwork which will take its\ntime. If you want to contribute<1\"\u0000>\nto it, join The Digipelago\nor Digitown Discord Server<1\"\u0000>\nfor more info!\nThank you for playing!<1\"\u0000>\nTranslation by Amko<1\"\u0000>\nand NerduMiner with the help\nof other community members!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6642,7 +6642,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, that sound!\nIt must be<17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message!!",
+			"text_contents": "Oh, that sound!\nIt must be <17\u0003>{8, MessageNpcName, +}<2\u0001耀>{4, message}!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6838,7 +6838,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "It's been a long time! did you\ngo back to your previous look?<1\"\u0000>\nBy the way, what happened\ntoday to make you come back?",
+			"text_contents": "It's been a long time! Did you\ngo back to your previous look?<1\"\u0000>\nBy the way, what happened\ntoday to make you come back?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -6880,7 +6880,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Today, I here, tell you\nsomething, very, very important!<1\"\u0000>\nYou know \"<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}\"?",
+			"text_contents": "Today, I here, tell you\nsomething, very, very<1\"\u0000>\nimportant!\nYou know \"<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}\"?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7006,7 +7006,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} is terrifying\nmonster, sealed away by<1\"\u0000>\nheros of the past with\nhelp of spirits. Seal was<1\"\u0000>\nbroken once in past by\ncertain cult, but was sealed<1\"\u0000>\nagain by actions of brave\nand ssimple Denpa Men.",
+			"text_contents": "<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} is terrifying\nmonster, ssealed away by<1\"\u0000>\nheroes of the past with\nhelp of spirits. Sseal was<1\"\u0000>\nbroken once in past by\ncertain cult, but wass ssealed<1\"\u0000>\nagain by actions of brave\nand ssimple Denpa Men.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7216,7 +7216,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "No1 What should we do?",
+			"text_contents": "No! What should we do?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7258,7 +7258,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Actually, there iss weapon,\ncalled \"Ultimate Banisher Sword\",<1\"\u0000>\ncan be used to counter\n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}.<1\"\u0000>\nSword sealed on top floor\nof \"<17\u0003>{8, MessageMapName, +}<2½耀>{4, message}\". In order,<1\"\u0000>\nbreak seal of door leading\nto room with sword, need<1\"\u0000>\nall 3 Orbs. Therefore, I want\ncustomer who have 3 Orbs,<1\"\u0000>\ngo there and get sword\non had. Hue hee!",
+			"text_contents": "Actually, there iss weapon,\n\"Ultimate Banisher Sword\",<1\"\u0000>\ncan be used to counter\n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}.<1\"\u0000>\nSword sealed on top floor\nof \"<17\u0003>{8, MessageMapName, +}<2½耀>{4, message}\". In order,<1\"\u0000>\nbreak seal of door leading\nto room with sword, need<1\"\u0000>\nall 3 Orbs. Therefore, I want\ncustomer who have 3 Orbs,<1\"\u0000>\ngo there and get sword\non hand. Hue hee!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7272,7 +7272,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "If we have that\n\"Ultimate Banisher Sword\", then<1\"\u0000>\nwe should be fine even\nif \n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} comes back to<1\"\u0000>\nlife!? Alright, I'll go get it!!",
+			"text_contents": "If we have that\n\"Ultimate Banisher Sword\", then<1\"\u0000>\nwe should be fine even\nif \n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} comes back to<1\"\u0000>\nlife!? Alright, I'll\ngo get it!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7286,7 +7286,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "This \"Ultimate Banisher Sword\",\nif we have it, then we'll<1\"\u0000>\nfine even when<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} comes\nback to life!? Okay!<1\"\u0000>\nI'll go pick it up!",
+			"text_contents": "This \"Ultimate Banisher Sword\",\nif we have it, then we'll be<1\"\u0000>\nfine even when<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} comes\nback to life!? Okay!<1\"\u0000>\nI'll go pick it up!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7328,7 +7328,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "If we have the\n\"Ultimate Banisher Sword\" in our<1\"\u0000>\nhands, we don't need to\nworry even if <17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} suddenly<1\"\u0000>\ncomes back to life!? ...Okay!\nI'll go get it!",
+			"text_contents": "If we have the\n\"Ultimate Banisher Sword\" in<1\"\u0000>\nour hands, we don't need to\nworry even if <17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +} suddenly<1\"\u0000>\ncomes back to life!? ...Okay!\nI'll go get it!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7370,7 +7370,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "If we have the\"Ultimate\nBanisher Sword\", and \n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}<1\"\u0000>\nis revived, nothing will\nhappen, right?<1\"\u0000>\n...Ah, got it! We have no\nchoice but go go, right?<1\"\u0000>\nAbsolutely!!",
+			"text_contents": "If we have the\"Ultimate\nBanisher Sword\", and \n<17\u0003>{9, MonsterParameter, +}<2ä耀>{3, name, +}<1\"\u0000>\nis revived, nothing will\nhappen, right?<1\"\u0000>\n...Ah, got it! We have no\nchoice but go, right?<1\"\u0000>\nAbsolutely!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -7384,7 +7384,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "As expected of you, dear\ncustomer!! You alreay huge<1\"\u0000>\nhero, hue hee!! Me, will\nleave sword-fight matter<1\"\u0000>\nto you!! Still have some\nresearch to do, sso please<1\"\u0000>\nexcuse for moment.<1\"\u0000>\nNOTE FROM TRANSLATOR:\nThis is the end of the<1\"\u0000>\ntranslation v.0.3 of TDMF!\nA full translation is now in<1\"\u0000>\nwork which will take its\ntime. From now on, text<1\"\u0000>\nwill not be (properly)\ntranslated!<1\"\u0000>\nTranslation by Amko and\nNerduMiner with the help of Star!",
+			"text_contents": "As expected of you, dear\ncustomer!! You already huge<1\"\u0000>\nhero, hue hee!! Me, will\nleave sword-fight matter<1\"\u0000>\nto you!! Still have some\nresearch to do, sso please<1\"\u0000>\nexcuse for moment.<1\"\u0000>\nNOTE FROM TRANSLATOR:\nThis is the end of the<1\"\u0000>\ntranslation v.0.3 of TDMF!\nA full translation is now in<1\"\u0000>\nwork which will take its\ntime. From now on, text<1\"\u0000>\nwill not be (properly)\ntranslated!<1\"\u0000>\nTranslation by Amko and\nNerduMiner with the help<1\"\u0000>\nof other community members!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -9218,7 +9218,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "That's right - a reincarnation\ninto the 9th generation!<1\"\u0000>\nBut...you don't have that\noption right away. You will<1\"\u0000>\nhave to undergo a trial to\ntest whether you are truly<1\"\u0000>\nworhty of that incredible power!\nThe place where the trial<1\"\u0000>\nawaits you is \"<17\u0003>{8, MessageMapName, +}<2Á耀>{4, message}\"!\nIt's simply just a place<1\"\u0000>\nfor trials! Once ready, head\nright there! In that place,<1\"\u0000>\na servant of the spirits will\nassess your power. If you<1\"\u0000>\nget his acknowledgment, a new\npower in the \"Spiri Shrine\"<1\"\u0000>\nwill emerge for you!!",
+			"text_contents": "That's right - a reincarnation\ninto the 9th generation!<1\"\u0000>\nBut...you don't have that\noption right away. You will<1\"\u0000>\nhave to undergo a trial to\ntest whether you are truly<1\"\u0000>\nworthy of that incredible\npower! The place where the<1\"\u0000>\ntrial awaits you is\n\"<17\u0003>{8, MessageMapName, +}<2Á耀>{4, message}\"!<1\"\u0000>\nIt's simply just a place\nfor trials! Once ready, head<1\"\u0000>\nright there! In that place,\na servant of the spirits will<1\"\u0000>\nassess your power. If you\nget his acknowledgment, a new<1\"\u0000>\npower in the \"Spirit Shrine\"\nwill emerge for you!!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

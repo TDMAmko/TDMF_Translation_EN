@@ -19,7 +19,7 @@
 	},
 	"text_info": [
 		{
-			"text_contents": "Get directions from Crystal\nagain?",
+			"text_contents": "Get directions from <17\u0003>{6, DenpaCustom}<2s耀>{3, name, +}\nagain?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -313,7 +313,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Oh, another Denpa Man!\nI just met one of your<1\"\u0000>\nkind of few moments ago.\nShe said she'll meet<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2þ耀>{3, name, +} and<1\"\u0000>\nheaded up the volcano.\nIf I remember correctly...<1\"\u0000>\nWasn't her name \"<17\u0003>{6, DenpaCustom}<2s耀>{3, name, +}\"?",
+			"text_contents": "Oh, another Denpa Man!\nI just met one of your<1\"\u0000>\nkind a few moments ago.\nShe said she'll meet<1\"\u0000>\nthe <17\u0003>{9, MonsterParameter, +}<2þ耀>{3, name, +} and<1\"\u0000>\nheaded up the volcano.\nIf I remember correctly...<1\"\u0000>\nWasn't her name \"<17\u0003>{6, DenpaCustom}<2s耀>{3, name, +}\"?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1083,7 +1083,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Lave is spewing out here too,\nso it remains dangerous!<1\"\u0000>\nI'll show you the\nsafe path here too!",
+			"text_contents": "Lave is spewing out here too,\nso it remains dangerous!<1\"\u0000>\nI'll show you the\nsafe path here as well!",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1293,7 +1293,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "That is because I have eyes\nthat can see a thousand<1\"\u0000>\nmiles in distance.\nIn this world, I can see<1\"\u0000>\nright through everything.\nBut Crystal, why did you<1\"\u0000>\ncome here?",
+			"text_contents": "That is because I have eyes\nthat can see a thousand<1\"\u0000>\nmiles in distance.\nIn this world, I can see<1\"\u0000>\nright through everything.\nBut <17\u0003>{6, DenpaCustom}<2s耀>{3, name, +}, why did you<1\"\u0000>\ncome here?",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1307,7 +1307,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "I've had this strange,\nunsettling feeling flutter<1\"\u0000>\nin my chest. I thought that\nit would be a great idea<1\"\u0000>\nto take a look to see if\nthe Orbs went missing...",
+			"text_contents": "I've had this strange,\nunsettling feeling flutter<1\"\u0000>\nin me. I thought that\nit would be a great idea<1\"\u0000>\nto take a look to see if\nthe Orbs went missing...",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,
@@ -1755,7 +1755,7 @@
 			"hasManualOffset": false
 		},
 		{
-			"text_contents": "Please take this with you.\nI'm sure it will come<1\"\u0000>\nin handy on your adventure.",
+			"text_contents": "Please take this with you.\nI'm sure it will come<1\"\u0000>\nin handy on your adventures.",
 			"hasEntryInOffsetOffsets": true,
 			"noTerminator": false,
 			"manualOffset": 0,

@@ -1,0 +1,17 @@
+Solution for patching custom translated title in Title.arc:
+
+DISCLAIMER: The script was generated via Claude Code.
+If you are unsure about its functions, the code can be simply viewed via
+a text editor. This is only supposed to be a temporary solution as long as
+no other tools are found which can correctly repack the PNG file into the SARC (ARC) file.
+
+1) Ensure that both Python scripts "etc1a4.py", "patch_title_logo.py", the original ARC file and the new png are in the working folder
+2) Run "patch_title_logo.py" via following command in the console (ensure you are in the correct folder):
+python patch_title_logo.py Title.arc [NAME_OF_TRANSLATED_LOGO.png] [OUTPUT_NAME.arc]
+(example: python patch_title_logo.py Title.arc TDMF_logo.png OUTPUT.arc)
+3) Paste the obtained OUTPUT_NAME.arc into the zip folder, delete the old Title.arc, and rename it back to Title.arc
+
+CAUSE OF PROBLEMS:
+
+Previously tested tools fail to correctly convert the PNG to a
+binary fitting into the SARC file 

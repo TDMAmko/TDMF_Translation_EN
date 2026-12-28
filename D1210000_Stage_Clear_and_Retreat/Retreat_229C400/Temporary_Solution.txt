@@ -1,0 +1,18 @@
+Temporary Solution for fixing repack issues with bch textures repacked via Ohana3ds:
+
+DISCLAIMER: The script was generated via Claude Code.
+If you are unsure about its functions, the code can be simply viewed via
+a text editor. This is only supposed to be a temporary solution as long as
+tdmfscripteditor is not able to correctly repack campaignCodeLocal_JP.bin.
+
+1) Ensure that the folder containing the original bch file and the folder containing the modified bch file (repacked with Ohana3ds) are in the same directory as fix_ohana_bch.py
+2) Run "fix_ohana_bch.py" via following command in the console (ensure you are in the correct folder where the pngs are):
+python fix_ohana_bch.py [FOLDER_NAME_WHERE_EDITED_BCH_IS]/[NAME_OF_BCH].bch [FOLDER_NAME_WHERE_ORIGINAL_BCH_IS]/[NAME_OF_BCH].bch -o FIXED.bch
+Example: python fix_ohana_bch.py 229C400/retire.bch 229C400_original/retire.bch -o FIXED.bch
+(Make sure you have Python installed)
+3) Paste the obtained FIXED.bch file into the zip folder and rename it to [NAME_OF_BCH].bch
+
+CAUSE OF PROBLEMS:
+
+Ohana3ds does not correctly set the texture format when replacing textures. Emulators do not have a problem
+with this, but on real Nintendo 3ds hardware, this will make the textures just look like red boxes.
