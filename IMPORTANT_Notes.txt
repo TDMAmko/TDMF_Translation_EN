@@ -44,4 +44,4 @@ Fix invalid string sequence (usually faulty line break e.g. \l instead of \n)
 
 Add a new speech bubble: <1\"\u0000>\n 
 (for stage text etc.)
-Home-Menu Char: <1ĳ\u0000> (test out!)
+Home-Menu Char: <1ĳ\u0000>
